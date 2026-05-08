@@ -1,0 +1,28 @@
+{
+  "name": "jingwen-feng-portfolio-2026",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "npm run validate-translations && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "lint": "eslint .",
+    "validate-translations": "node scripts/validate-translations.mjs",
+    "optimize-images": "node scripts/optimize-images.mjs",
+    "generate-sitemap": "node scripts/generate-sitemap.mjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "4.3.4",
+    "vite": "5.4.21",
+    "typescript": "5.6.3",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "eslint": "9.14.0",
+    "sharp": "0.33.5"
+  }
+}

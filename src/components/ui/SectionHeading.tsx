@@ -1,0 +1,1 @@
+export function SectionHeading({eyebrow,title,intro}:{eyebrow:string;title:string;intro?:string}) { return <div className="section-heading"><span className="eyebrow">{eyebrow}</span><h2 className="section-title">{title}</h2>{intro && <p className="section-intro">{intro}</p>}</div>; }

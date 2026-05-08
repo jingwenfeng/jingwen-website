@@ -1,0 +1,836 @@
+{
+  "profile": {
+    "name": "Jingwen Feng",
+    "email": "Jingwen.Feng@tufts.edu",
+    "links": {
+      "github": "https://github.com/jingwenfeng",
+      "linkedin": "https://www.linkedin.com/in/jingwen-feng/",
+      "instagram": "https://instagram.com/jingwencutee",
+      "resume": "/downloads/Jingwen_Feng_Resume.pdf"
+    },
+    "location": {
+      "en": "Boston, MA",
+      "zh": "美国波士顿",
+      "de": "Boston, MA"
+    },
+    "headline": {
+      "en": "Applied Mathematics · Machine Learning · Human-Robot Interaction · Music AI",
+      "zh": "应用数学 · 机器学习 · 人机交互 · 音乐 AI",
+      "de": "Angewandte Mathematik · Machine Learning · HRI · Musik-KI"
+    }
+  },
+  "education": [
+    {
+      "school": "Tufts University",
+      "degree": {
+        "en": "M.S. Applied Mathematics, focus on Machine Learning",
+        "zh": "应用数学硕士，机器学习方向",
+        "de": "M.S. Angewandte Mathematik, Schwerpunkt Machine Learning"
+      },
+      "dates": "Sep 2023 – Dec 2025",
+      "location": "Boston, MA",
+      "honors": null
+    },
+    {
+      "school": "University of Massachusetts Boston",
+      "degree": {
+        "en": "B.S. Mathematics & B.S. Computer Science",
+        "zh": "数学学士 & 计算机科学学士",
+        "de": "B.S. Mathematik & B.S. Informatik"
+      },
+      "dates": "Sep 2020 – May 2023",
+      "location": "Boston, MA",
+      "honors": "Summa Cum Laude"
+    }
+  ],
+  "skills": [
+    {
+      "group": {
+        "en": "ML / AI",
+        "zh": "机器学习 / AI",
+        "de": "ML / KI"
+      },
+      "items": [
+        "Python",
+        "Machine Learning",
+        "Deep Learning",
+        "Neural Network Approximation Theory",
+        "NLP Algorithms",
+        "PyTorch",
+        "TensorFlow",
+        "Transformers",
+        "Scikit-Learn",
+        "pretty-midi"
+      ]
+    },
+    {
+      "group": {
+        "en": "Mathematics & modeling",
+        "zh": "数学与建模",
+        "de": "Mathematik & Modellierung"
+      },
+      "items": [
+        "Mathematical Modeling",
+        "Numerical Linear Algebra",
+        "Convex Optimization",
+        "Spectral Graph Theory",
+        "Probability",
+        "Approximation Theory in ML",
+        "Statistical Modeling"
+      ]
+    },
+    {
+      "group": {
+        "en": "Programming & data tools",
+        "zh": "编程与数据工具",
+        "de": "Programmierung & Datentools"
+      },
+      "items": [
+        "NumPy",
+        "Pandas",
+        "Matplotlib",
+        "Java",
+        "MATLAB",
+        "C",
+        "SQL",
+        "JavaScript",
+        "HTML/CSS",
+        "R",
+        "Mathematica",
+        "spaCy",
+        "Git",
+        "Dash"
+      ]
+    },
+    {
+      "group": {
+        "en": "HRI, languages & arts",
+        "zh": "人机交互、语言与艺术",
+        "de": "HRI, Sprachen & Kunst"
+      },
+      "items": [
+        "Human-Robot Interaction",
+        "DIARC",
+        "Neuro-Symbolic AI",
+        "Mixed-Initiative Co-Creation",
+        "English",
+        "Chinese",
+        "German",
+        "Piano",
+        "Visual Art",
+        "Painting"
+      ]
+    }
+  ],
+  "focusCards": [
+    {
+      "title": {
+        "en": "Music AI",
+        "zh": "音乐 AI",
+        "de": "Musik-KI"
+      },
+      "text": {
+        "en": "Geometric and neural motif models for Beethoven-style structure.",
+        "zh": "用于贝多芬风格结构的几何与神经动机模型。",
+        "de": "Geometrische und neuronale Motivmodelle für Beethoven-Strukturen."
+      },
+      "icon": "♪"
+    },
+    {
+      "title": {
+        "en": "Human-Robot Interaction",
+        "zh": "人机/机器人交互",
+        "de": "Mensch-Roboter-Interaktion"
+      },
+      "text": {
+        "en": "Mixed-initiative dialogue systems for creative physical collaboration.",
+        "zh": "面向创意物理协作的混合主动对话系统。",
+        "de": "Mixed-Initiative-Dialogsysteme für kreative physische Zusammenarbeit."
+      },
+      "icon": "🤖"
+    },
+    {
+      "title": {
+        "en": "Mathematical ML",
+        "zh": "数学化机器学习",
+        "de": "Mathematisches ML"
+      },
+      "text": {
+        "en": "Convex geometry, spectral methods, and interpretable modeling.",
+        "zh": "凸几何、谱方法与可解释建模。",
+        "de": "Konvexe Geometrie, Spektralmethoden und interpretierbare Modellierung."
+      },
+      "icon": "△"
+    },
+    {
+      "title": {
+        "en": "Humanitarian AI",
+        "zh": "人道主义 AI",
+        "de": "Humanitäre KI"
+      },
+      "text": {
+        "en": "Graph diffusion and calibrated risk forecasting for civilian-impact early warning.",
+        "zh": "用于平民影响早期预警的图扩散与校准风险预测。",
+        "de": "Graphdiffusion und kalibrierte Risikoprognosen für zivile Frühwarnung."
+      },
+      "icon": "⟡"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "human-robot-creative-collaboration",
+      "category": "publications",
+      "statusKey": "status.publication",
+      "badge": {
+        "en": "Publication · ICSR + AI 2024 · Oct 24, 2024",
+        "zh": "论文发表 · ICSR + AI 2024 · 2024年10月24日",
+        "de": "Publikation · ICSR + AI 2024 · 24. Okt. 2024"
+      },
+      "title": {
+        "en": "Towards Human-Robot Co-Creative Collaboration Through Interactive Task Dialogue",
+        "zh": "通过交互式任务对话实现人机共创协作",
+        "de": "Towards Human-Robot Co-Creative Collaboration Through Interactive Task Dialogue"
+      },
+      "role": {
+        "en": "Coauthor · HRI, LLMs, neuro-symbolic AI",
+        "zh": "合作者 · 人机交互、LLM、神经符号 AI",
+        "de": "Koautorin · HRI, LLMs, neuro-symbolische KI"
+      },
+      "date": "2024",
+      "image": "/media/projects/hri-robot-task-dialogue.jpg",
+      "tags": [
+        "HRI",
+        "LLMs",
+        "DIARC",
+        "User Study",
+        "Mixed-Initiative Co-Creation"
+      ],
+      "summary": {
+        "en": "A mixed-initiative human-robot collaboration study where a robot arm supports a creative cake-decoration task through interactive dialogue, suggestion modes, and task-specific reasoning.",
+        "zh": "一个混合主动的人机协作研究：机器人手臂通过交互对话、建议模式和任务推理支持创意蛋糕装饰任务。",
+        "de": "Eine Mixed-Initiative-Studie, in der ein Roboterarm eine kreative Kuchendekorationsaufgabe durch Dialog, Vorschlagsmodi und aufgabenspezifische Begründungen unterstützt."
+      },
+      "question": {
+        "en": "Can interactive task dialogue make a robot feel more useful as a creative collaborator in a physical design task?",
+        "zh": "在物理创意任务中，交互式任务对话是否能让机器人更像一个有帮助的共创伙伴？",
+        "de": "Kann interaktiver Aufgabendialog einen Roboter in einer physischen Designaufgabe als hilfreicheren kreativen Partner erscheinen lassen?"
+      },
+      "methods": {
+        "en": [
+          "Integrated GPT-style language understanding with a symbolic constraint satisfaction layer and the DIARC robot architecture.",
+          "Compared command-following, random suggestion, and preference-aware reasonable suggestion modes.",
+          "Collected survey and behavioral measures around task experience, robot perception, and creative self-efficacy."
+        ],
+        "zh": [
+          "将 GPT 风格语言理解、符号约束求解层与 DIARC 机器人架构结合。",
+          "比较命令执行、随机建议与偏好感知的合理建议三种模式。",
+          "收集任务体验、机器人感知和创意自我效能相关的问卷与行为指标。"
+        ],
+        "de": [
+          "Verknüpfte GPT-ähnliches Sprachverstehen mit symbolischer Constraint-Satisfaction und der DIARC-Roboterarchitektur.",
+          "Verglich Befehlsausführung, zufällige Vorschläge und präferenzbewusste begründete Vorschläge.",
+          "Erfasste Fragebogen- und Verhaltensmaße zu Aufgabenerlebnis, Roboterwahrnehmung und kreativer Selbstwirksamkeit."
+        ]
+      },
+      "results": {
+        "en": [
+          "Pilot/user-study setting with Tufts participants.",
+          "Perceived agent creativity was an important factor for engagement.",
+          "No exaggerated claim is made: the study did not show a significant overall effect on all satisfaction or self-efficacy measures."
+        ],
+        "zh": [
+          "在 Tufts 参与者中开展试点/用户研究。",
+          "被感知的智能体创造性是影响参与度的重要因素。",
+          "不夸大结果：研究并未在所有满意度或自我效能指标上得到显著整体效应。"
+        ],
+        "de": [
+          "Pilot-/User-Study mit Teilnehmenden aus Tufts.",
+          "Die wahrgenommene Kreativität des Agenten war ein wichtiger Faktor für Engagement.",
+          "Keine überzogene Aussage: Die Studie zeigte keinen signifikanten Gesamteffekt auf alle Zufriedenheits- oder Selbstwirksamkeitsmaße."
+        ]
+      },
+      "contribution": {
+        "en": "This work positioned Jingwen’s HRI research at the boundary between language, symbolic reasoning, physical robotics, and creative collaboration.",
+        "zh": "该工作将靖雯的人机交互研究定位在语言、符号推理、物理机器人与创意协作的交界处。",
+        "de": "Diese Arbeit positioniert Jingwens HRI-Forschung an der Schnittstelle von Sprache, symbolischem Schließen, physischer Robotik und kreativer Zusammenarbeit."
+      },
+      "limitations": {
+        "en": [
+          "Pilot scale and convenience participant population.",
+          "The robot was not always perceived as a creative agent, limiting creative engagement."
+        ],
+        "zh": [
+          "试点规模较小，参与者群体便利抽样。",
+          "机器人并不总是被视为创意主体，从而限制了共创参与。"
+        ],
+        "de": [
+          "Pilotmaßstab und Convenience-Stichprobe.",
+          "Der Roboter wurde nicht immer als kreativer Agent wahrgenommen, was kreatives Engagement begrenzte."
+        ]
+      },
+      "links": [
+        {
+          "labelKey": "button.paper",
+          "href": "/papers/towards-human-robot-creative-collaboration.pdf"
+        },
+        {
+          "labelKey": "button.official",
+          "href": "https://doi.org/10.1007/978-981-96-3519-1_14"
+        }
+      ]
+    },
+    {
+      "slug": "geometry-routed-beethoven-motifs",
+      "category": "current",
+      "statusKey": "status.courseFinal",
+      "badge": {
+        "en": "Spring 2026 Course Final Project · Manuscript for professor review",
+        "zh": "2026 春季课程期末项目 · 准备提交教授审阅",
+        "de": "Kursabschlussprojekt Frühjahr 2026 · Manuskript für Professoren-Review"
+      },
+      "title": {
+        "en": "Geometry-Routed Convex Realization of Beethoven 4-Note Motifs",
+        "zh": "贝多芬四音动机的几何路由凸实现",
+        "de": "Geometry-Routed Convex Realization of Beethoven 4-Note Motifs"
+      },
+      "role": {
+        "en": "Independent research manuscript · Music AI + convex geometry",
+        "zh": "独立研究手稿 · 音乐 AI + 凸几何",
+        "de": "Eigenständiges Forschungsmanuskript · Musik-KI + konvexe Geometrie"
+      },
+      "date": "Spring 2026",
+      "image": "/media/projects/beethoven-d5-simplex.png",
+      "tags": [
+        "Music AI",
+        "D5 Simplex",
+        "Spectral Clustering",
+        "Convex Geometry",
+        "Barycentric Coordinates",
+        "PCA"
+      ],
+      "metrics": [
+        {
+          "label": {
+            "en": "MIDI pieces",
+            "zh": "MIDI 乐曲/乐章",
+            "de": "MIDI-Stücke/-Sätze"
+          },
+          "value": "66"
+        },
+        {
+          "label": {
+            "en": "4-note sentences",
+            "zh": "四音短句",
+            "de": "Vier-Noten-Sätze"
+          },
+          "value": "82,316"
+        },
+        {
+          "label": {
+            "en": "Motifs",
+            "zh": "动机类别",
+            "de": "Motive"
+          },
+          "value": "386"
+        },
+        {
+          "label": {
+            "en": "Assigned ratio",
+            "zh": "分配率",
+            "de": "Zuordnungsrate"
+          },
+          "value": "97.06%"
+        },
+        {
+          "label": {
+            "en": "Silhouette",
+            "zh": "轮廓系数",
+            "de": "Silhouette"
+          },
+          "value": "0.7039"
+        }
+      ],
+      "summary": {
+        "en": "A geometric model of Beethoven 4-note motifs that maps sentences into a D5 simplex, discovers motif classes, studies global convex structure, and routes local motif realization through prototype, fiber, and barycentric models.",
+        "zh": "一个贝多芬四音动机的几何模型：将短句映射到 D5 单纯形，发现动机类别，研究全局凸结构，并用原型、纤维和重心模型进行局部实现路由。",
+        "de": "Ein geometrisches Modell von Beethovens Vier-Noten-Motiven: Sätze werden in einen D5-Simplex abgebildet, Motivklassen entdeckt, globale konvexe Struktur analysiert und lokale Realisierung über Prototyp-, Faser- und baryzentrische Modelle geroutet."
+      },
+      "question": {
+        "en": "How can a short Beethoven motif keep its identity while changing in local pitch-rhythm form?",
+        "zh": "一个短小的贝多芬动机如何在局部音高/节奏变化中保持身份？",
+        "de": "Wie kann ein kurzes Beethoven-Motiv seine Identität behalten, während sich lokale Tonhöhen- und Rhythmusformen ändern?"
+      },
+      "methods": {
+        "en": [
+          "Extracted melody paths from polyphonic MIDI and filtered overlapping 4-note windows.",
+          "Mapped pitch and rhythm-gap differences into a positive D5 simplex representation.",
+          "Built motif classes with robust blockwise DTW, sparse affinity graphs, and spectral clustering.",
+          "Modeled local sentence clouds with routed prototype, PCA-fiber, and barycentric convex rules."
+        ],
+        "zh": [
+          "从复调 MIDI 中提取旋律路径，并筛选重叠四音窗口。",
+          "将音高差和节奏间隔差映射到正的 D5 单纯形表示。",
+          "使用鲁棒分块 DTW、稀疏亲和图和谱聚类构建动机类别。",
+          "用原型、PCA 纤维和重心凸组合规则对局部短句云进行路由建模。"
+        ],
+        "de": [
+          "Extrahierte Melodiepfade aus polyphonen MIDI-Dateien und filterte überlappende Vier-Noten-Fenster.",
+          "Bildete Tonhöhen- und Rhythmusabstandsdifferenzen in eine positive D5-Simplex-Darstellung ab.",
+          "Erstellte Motivklassen mit robustem blockweisem DTW, sparsamen Affinitätsgraphen und Spectral Clustering.",
+          "Modellierte lokale Satzwolken mit gerouteten Prototyp-, PCA-Faser- und baryzentrisch-konvexen Regeln."
+        ]
+      },
+      "results": {
+        "en": [
+          "386 final motif classes with 97.06% assignment ratio and silhouette 0.7039.",
+          "Global medoid cloud has affine rank 4 with 53 extreme motifs generating all 386 medoids.",
+          "Routed held-out RMSE: prototype 0.00472, fiber 0.00882, barycentric 0.00957."
+        ],
+        "zh": [
+          "得到 386 个最终动机类别，分配率 97.06%，轮廓系数 0.7039。",
+          "全局 medoid 云仿射秩为 4，53 个极点生成全部 386 个 medoid。",
+          "路由模型测试 RMSE：原型 0.00472、纤维 0.00882、重心 0.00957。"
+        ],
+        "de": [
+          "386 finale Motivklassen mit 97,06% Zuordnungsrate und Silhouette 0,7039.",
+          "Die globale Medoid-Wolke hat affinen Rang 4; 53 Extremmotive erzeugen alle 386 Medoide.",
+          "Geroutete Hold-out-RMSE: Prototyp 0,00472, Faser 0,00882, baryzentrisch 0,00957."
+        ]
+      },
+      "contribution": {
+        "en": "The project turns short motif labels into multi-scale geometric objects: points, clouds, convex hulls, anchors, and routed local realizations.",
+        "zh": "该项目把短动机标签转化为多尺度几何对象：点、点云、凸包、锚点与路由局部实现。",
+        "de": "Das Projekt verwandelt kurze Motivlabels in mehrskalige geometrische Objekte: Punkte, Wolken, konvexe Hüllen, Anker und geroutete lokale Realisierungen."
+      },
+      "limitations": {
+        "en": [
+          "The model uses short local 4-note units and does not capture long-range form, harmony, articulation, or dynamics.",
+          "The current decoder maps generated D5 points to nearest real Beethoven sentences, so it is validity-focused rather than a fully novel symbolic generator."
+        ],
+        "zh": [
+          "模型只处理局部四音单位，不能捕捉长程结构、和声、奏法或力度。",
+          "当前解码器把生成的 D5 点映射到最近的真实贝多芬短句，因此更偏向有效性而不是完全新颖的符号生成。"
+        ],
+        "de": [
+          "Das Modell nutzt kurze lokale Vier-Noten-Einheiten und erfasst keine langfristige Form, Harmonie, Artikulation oder Dynamik.",
+          "Der aktuelle Decoder ordnet generierte D5-Punkte dem nächsten realen Beethoven-Satz zu; er ist eher validitätsorientiert als ein vollständig neuer symbolischer Generator."
+        ]
+      },
+      "links": [
+        {
+          "labelKey": "button.paper",
+          "href": "/papers/geometry-routed-convex-realization-beethoven.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "beethoven-next-note-prediction",
+      "category": "music",
+      "statusKey": "status.prototype",
+      "badge": {
+        "en": "Fall 2025 Research Prototype",
+        "zh": "2025 秋季研究原型",
+        "de": "Forschungsprototyp Herbst 2025"
+      },
+      "title": {
+        "en": "Next Note Prediction with Beethoven-Style Motif Modeling",
+        "zh": "基于贝多芬风格动机建模的下一个音符预测",
+        "de": "Next Note Prediction with Beethoven-Style Motif Modeling"
+      },
+      "role": {
+        "en": "Independent prototype · PyTorch + Transformers",
+        "zh": "独立原型 · PyTorch + Transformer",
+        "de": "Eigenständiger Prototyp · PyTorch + Transformer"
+      },
+      "date": "Fall 2025",
+      "image": "/media/projects/next-note-generated-score.png",
+      "tags": [
+        "Music Generation",
+        "Transformers",
+        "Polynomial Features",
+        "Motif Modeling",
+        "PyTorch"
+      ],
+      "metrics": [
+        {
+          "label": {
+            "en": "Motif assignment",
+            "zh": "动机分配",
+            "de": "Motivzuordnung"
+          },
+          "value": "0.95"
+        },
+        {
+          "label": {
+            "en": "Next-pitch val acc.",
+            "zh": "下一个音高验证准确率",
+            "de": "Next-Pitch-Validierungsgenauigkeit"
+          },
+          "value": "0.81"
+        },
+        {
+          "label": {
+            "en": "Next-motif val acc.",
+            "zh": "下一个动机验证准确率",
+            "de": "Next-Motif-Validierungsgenauigkeit"
+          },
+          "value": "0.89"
+        },
+        {
+          "label": {
+            "en": "Duration MAE",
+            "zh": "时值 MAE",
+            "de": "Dauer-MAE"
+          },
+          "value": "0.14"
+        }
+      ],
+      "summary": {
+        "en": "An experimental motif-based music generation system that used polynomial motif representations and Transformer-based pitch, duration, and transition models to generate Beethoven-style phrases.",
+        "zh": "一个实验性的动机驱动音乐生成系统，使用多项式动机表示和基于 Transformer 的音高、时值、动机转移模型生成贝多芬风格短句。",
+        "de": "Ein experimentelles motivbasiertes Musikgenerierungssystem mit polynomialen Motivdarstellungen und Transformer-basierten Tonhöhen-, Dauer- und Übergangsmodellen."
+      },
+      "question": {
+        "en": "Can a system first choose a motif and then generate pitch, duration, and motif transitions to stay closer to Beethoven-style structure?",
+        "zh": "系统能否先选择动机，再生成音高、时值和动机转移，从而更接近贝多芬风格结构？",
+        "de": "Kann ein System zuerst ein Motiv wählen und dann Tonhöhe, Dauer und Motivübergänge erzeugen, um näher an Beethoven-Strukturen zu bleiben?"
+      },
+      "methods": {
+        "en": [
+          "Converted MIDI into note-event CSV data and selected a monophonic melody line.",
+          "Represented fragments with time-normalized, pitch-shift-normalized polynomial curves.",
+          "Trained motif-specific Transformer models for pitch and duration and a transition model between motifs."
+        ],
+        "zh": [
+          "将 MIDI 转换为音符事件 CSV，并选择单声部旋律线。",
+          "用时间归一化、音高平移归一化的多项式曲线表示片段。",
+          "为每个动机训练音高与时值 Transformer 模型，并训练动机间转移模型。"
+        ],
+        "de": [
+          "Konvertierte MIDI in Note-Event-CSV-Daten und wählte eine monophone Melodielinie.",
+          "Repräsentierte Fragmente durch zeitnormalisierte, tonhöhenverschiebungsinvariante Polynomkurven.",
+          "Trainierte motivspezifische Transformer für Tonhöhe und Dauer sowie ein Übergangsmodell zwischen Motiven."
+        ]
+      },
+      "results": {
+        "en": [
+          "0.95 motif assignment validation accuracy, 0.81 next-pitch accuracy, 0.89 next-motif transition accuracy, and 0.14 beat duration MAE.",
+          "One generated piece scored 6.67/10 in a small Beethoven-likeness listening evaluation.",
+          "The prototype was useful but not fully stable; it motivated the later geometry-routed project."
+        ],
+        "zh": [
+          "动机分配验证准确率 0.95、下一个音高准确率 0.81、下一个动机转移准确率 0.89、时值 MAE 0.14 拍。",
+          "在小规模“贝多芬相似度”听评中，一首生成作品得分 6.67/10。",
+          "该原型有价值但不完全稳定，推动了后来的几何路由项目。"
+        ],
+        "de": [
+          "0,95 Validierungsgenauigkeit für Motivzuordnung, 0,81 für nächste Tonhöhe, 0,89 für nächsten Motivübergang und 0,14 Beat-Dauer-MAE.",
+          "Ein generiertes Stück erreichte in einer kleinen Beethoven-Ähnlichkeitsbewertung 6,67/10.",
+          "Der Prototyp war nützlich, aber nicht vollständig stabil; er motivierte das spätere geometry-routed Projekt."
+        ]
+      },
+      "contribution": {
+        "en": "This prototype clarified why motif identity and motif realization need stronger geometric modeling.",
+        "zh": "这个原型帮助澄清：动机身份与动机实现需要更强的几何建模。",
+        "de": "Dieser Prototyp machte klar, warum Motividentität und Motiv-Realisierung stärkere geometrische Modellierung brauchen."
+      },
+      "limitations": {
+        "en": [
+          "Generation quality was inconsistent, especially when errors accumulated over long contexts.",
+          "The model used mostly short fragments and monophonic notes, losing harmony, texture, pedal, dynamics, and articulation."
+        ],
+        "zh": [
+          "生成质量不稳定，尤其是长上下文中误差累积时。",
+          "模型主要使用短片段和单声部音符，丢失了和声、织体、踏板、力度与奏法。"
+        ],
+        "de": [
+          "Die Generierungsqualität war inkonsistent, besonders wenn Fehler über längere Kontexte akkumulierten.",
+          "Das Modell nutzte überwiegend kurze Fragmente und monophone Noten; Harmonie, Textur, Pedal, Dynamik und Artikulation gingen verloren."
+        ]
+      },
+      "links": [
+        {
+          "labelKey": "button.paper",
+          "href": "/papers/next-note-prediction-beethoven-style.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "humanitarian-early-warning-graph-diffusion",
+      "category": "current",
+      "statusKey": "status.ongoing",
+      "badge": {
+        "en": "2026 Ongoing",
+        "zh": "2026 进行中",
+        "de": "2026 laufend"
+      },
+      "title": {
+        "en": "Humanitarian Early Warning via Spectral Graph Diffusion",
+        "zh": "基于谱图扩散的人道主义早期预警",
+        "de": "Humanitarian Early Warning via Spectral Graph Diffusion"
+      },
+      "role": {
+        "en": "Ongoing research · graph diffusion + sparse convex inverse problems",
+        "zh": "进行中研究 · 图扩散 + 稀疏凸逆问题",
+        "de": "Laufende Forschung · Graphdiffusion + sparse konvexe inverse Probleme"
+      },
+      "date": "2026",
+      "image": "/media/projects/humanitarian-graph-diffusion.png",
+      "tags": [
+        "Spectral Graph Theory",
+        "Convex Optimization",
+        "PyTorch",
+        "Risk Forecasting",
+        "Calibration"
+      ],
+      "summary": {
+        "en": "A graph-based early-warning system for humanitarian civilian-impact forecasting using spectral graph diffusion, sparse convex inverse problems, Laplacian regularization, and time-lag features.",
+        "zh": "一个基于图的人道主义平民影响早期预警系统，使用谱图扩散、稀疏凸逆问题、拉普拉斯正则化与时间滞后特征。",
+        "de": "Ein graphbasiertes Frühwarnsystem für humanitäre Vorhersagen ziviler Auswirkungen mit spektraler Graphdiffusion, sparsamen konvexen inversen Problemen, Laplace-Regularisierung und Zeitverzugsmerkmalen."
+      },
+      "question": {
+        "en": "Can spatial graph structure and temporal lag features improve calibrated forecasts for humanitarian civilian-impact risk?",
+        "zh": "空间图结构与时间滞后特征能否改善 humanitarian 平民影响风险的校准预测？",
+        "de": "Können räumliche Graphstruktur und zeitliche Lag-Features kalibrierte Prognosen humanitärer ziviler Risiken verbessern?"
+      },
+      "methods": {
+        "en": [
+          "Model city-level incident risk with a graph-based logistic model.",
+          "Use Laplacian regularization for spatial smoothness across connected cities.",
+          "Add time-lag features and evaluate with calibrated probabilistic metrics."
+        ],
+        "zh": [
+          "使用基于图的 logistic 模型建模城市级事件风险。",
+          "用拉普拉斯正则化约束相连城市之间的空间平滑性。",
+          "加入时间滞后特征，并使用校准概率指标评估。"
+        ],
+        "de": [
+          "Modelliert städtisches Vorfallrisiko mit einem graphbasierten logistischen Modell.",
+          "Nutzt Laplace-Regularisierung für räumliche Glattheit zwischen verbundenen Städten.",
+          "Ergänzt Zeitverzugsmerkmale und evaluiert mit kalibrierten probabilistischen Metriken."
+        ]
+      },
+      "results": {
+        "en": [
+          "Ongoing project; no final performance claim is shown yet.",
+          "The website presents the mathematical plan without inventing unconfirmed results."
+        ],
+        "zh": [
+          "项目进行中；暂不展示最终性能声明。",
+          "网站展示数学方案，不编造未确认结果。"
+        ],
+        "de": [
+          "Laufendes Projekt; noch keine finale Leistungsbehauptung.",
+          "Die Website zeigt den mathematischen Plan, ohne unbestätigte Ergebnisse zu erfinden."
+        ]
+      },
+      "contribution": {
+        "en": "This project extends Jingwen’s mathematical ML work toward socially meaningful risk forecasting.",
+        "zh": "该项目将靖雯的数学化机器学习工作扩展到具有社会意义的风险预测。",
+        "de": "Dieses Projekt erweitert Jingwens mathematisches ML in Richtung gesellschaftlich relevanter Risikoprognosen."
+      },
+      "limitations": {
+        "en": [
+          "Needs careful data validation, calibration checks, and ethical framing before deployment."
+        ],
+        "zh": [
+          "部署前需要严格数据验证、校准检查与伦理框架。"
+        ],
+        "de": [
+          "Vor Deployment sind sorgfältige Datenvalidierung, Kalibrierungsprüfungen und ethische Rahmung nötig."
+        ]
+      },
+      "links": []
+    },
+    {
+      "slug": "heart-disease-prediction",
+      "category": "applied",
+      "statusKey": "status.applied",
+      "badge": {
+        "en": "2024 Applied ML Project",
+        "zh": "2024 应用机器学习项目",
+        "de": "2024 angewandtes ML-Projekt"
+      },
+      "title": {
+        "en": "Heart Disease Prediction System",
+        "zh": "心脏病预测系统",
+        "de": "Heart Disease Prediction System"
+      },
+      "role": {
+        "en": "Applied ML pipeline · Scikit-Learn + model evaluation",
+        "zh": "应用机器学习流程 · Scikit-Learn + 模型评估",
+        "de": "Angewandte ML-Pipeline · Scikit-Learn + Modellevaluation"
+      },
+      "date": "2024",
+      "image": "/media/projects/heart-disease-model-card.png",
+      "tags": [
+        "Scikit-Learn",
+        "KNN",
+        "SVM",
+        "Logistic Regression",
+        "Random Forest",
+        "PCA"
+      ],
+      "summary": {
+        "en": "A clinical prediction pipeline comparing KNN, SVM, Logistic Regression, and Random Forest with feature standardization, train/test split, cross-validation, PCA, and classification metrics.",
+        "zh": "一个临床预测流程，比较 KNN、SVM、Logistic 回归和随机森林，并使用特征标准化、训练/测试划分、交叉验证、PCA 与分类指标。",
+        "de": "Eine klinische Vorhersagepipeline, die KNN, SVM, logistische Regression und Random Forest mit Standardisierung, Train/Test-Split, Cross-Validation, PCA und Klassifikationsmetriken vergleicht."
+      },
+      "question": {
+        "en": "Which classical ML models best capture nonlinear clinical feature patterns for heart-disease prediction?",
+        "zh": "哪些经典机器学习模型最能捕捉心脏病预测中的非线性临床特征模式？",
+        "de": "Welche klassischen ML-Modelle erfassen nichtlineare klinische Feature-Muster für Herzkrankheitsvorhersage am besten?"
+      },
+      "methods": {
+        "en": [
+          "Built a full scikit-learn pipeline with standardization and train/test evaluation.",
+          "Compared KNN, SVM, Logistic Regression, Random Forest, PCA, and cross-validation."
+        ],
+        "zh": [
+          "构建包含标准化和训练/测试评估的完整 scikit-learn 流程。",
+          "比较 KNN、SVM、Logistic 回归、随机森林、PCA 和交叉验证。"
+        ],
+        "de": [
+          "Erstellte eine vollständige scikit-learn-Pipeline mit Standardisierung und Train/Test-Evaluation.",
+          "Verglich KNN, SVM, logistische Regression, Random Forest, PCA und Cross-Validation."
+        ]
+      },
+      "results": {
+        "en": [
+          "KNN achieved 98.5% accuracy; Logistic Regression achieved 83.9%.",
+          "SVM and Random Forest reached 100% accuracy on the reported split, suggesting strong nonlinear fit but also requiring careful generalization checks."
+        ],
+        "zh": [
+          "KNN 准确率 98.5%；Logistic 回归准确率 83.9%。",
+          "SVM 和随机森林在报告划分上达到 100%，说明非线性拟合很强，但也需要认真检查泛化。"
+        ],
+        "de": [
+          "KNN erreichte 98,5% Genauigkeit; logistische Regression 83,9%.",
+          "SVM und Random Forest erreichten im berichteten Split 100%, was starke nichtlineare Anpassung nahelegt, aber sorgfältige Generalisierungschecks erfordert."
+        ]
+      },
+      "contribution": {
+        "en": "A clear applied ML project showing end-to-end modeling, metrics, and practical evaluation.",
+        "zh": "一个清晰的应用机器学习项目，展示端到端建模、指标和实践评估。",
+        "de": "Ein klares angewandtes ML-Projekt mit End-to-End-Modellierung, Kennzahlen und praktischer Evaluation."
+      },
+      "limitations": {
+        "en": [
+          "Medical prediction should be interpreted carefully and validated on external cohorts before real clinical use."
+        ],
+        "zh": [
+          "医学预测需要谨慎解释，并在外部人群上验证后才可用于真实临床。"
+        ],
+        "de": [
+          "Medizinische Vorhersagen müssen vorsichtig interpretiert und vor klinischer Nutzung extern validiert werden."
+        ]
+      },
+      "links": [
+        {
+          "labelKey": "button.github",
+          "href": "https://github.com/jingwenfeng/heart_disease_model"
+        }
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "date": "Spring 2026",
+      "category": {
+        "en": "Music AI",
+        "zh": "音乐 AI",
+        "de": "Musik-KI"
+      },
+      "title": {
+        "en": "Geometry-routed Beethoven motif manuscript",
+        "zh": "贝多芬动机几何路由手稿",
+        "de": "Geometry-routed Beethoven-Motiv-Manuskript"
+      },
+      "text": {
+        "en": "Prepared a course final manuscript using D5 simplex geometry, spectral clustering, convex hulls, and routed motif realization.",
+        "zh": "完成课程期末手稿，使用 D5 单纯形几何、谱聚类、凸包和路由动机实现。",
+        "de": "Kursabschluss-Manuskript mit D5-Simplex-Geometrie, Spectral Clustering, konvexen Hüllen und gerouteter Motivrealisierung vorbereitet."
+      }
+    },
+    {
+      "date": "Fall 2025",
+      "category": {
+        "en": "Prototype",
+        "zh": "研究原型",
+        "de": "Prototyp"
+      },
+      "title": {
+        "en": "Beethoven next-note prototype",
+        "zh": "贝多芬下一个音符预测原型",
+        "de": "Beethoven-Next-Note-Prototyp"
+      },
+      "text": {
+        "en": "Built an exploratory motif-based generator with polynomial features and Transformer-based pitch, duration, and transition models.",
+        "zh": "构建探索性动机生成系统，使用多项式特征与 Transformer 音高、时值和转移模型。",
+        "de": "Exploratives motivbasiertes Generatorsystem mit polynomialen Features und Transformer-basierten Tonhöhen-, Dauer- und Übergangsmodellen gebaut."
+      }
+    },
+    {
+      "date": "Oct 24, 2024",
+      "category": {
+        "en": "Publication",
+        "zh": "论文发表",
+        "de": "Publikation"
+      },
+      "title": {
+        "en": "ICSR + AI human-robot co-creative collaboration publication",
+        "zh": "ICSR + AI 人机共创协作论文",
+        "de": "ICSR + AI Publikation zu Mensch-Roboter-Kokreation"
+      },
+      "text": {
+        "en": "Published work on interactive task dialogue for creative human-robot collaboration.",
+        "zh": "发表关于交互式任务对话与创意人机协作的工作。",
+        "de": "Arbeit über interaktiven Aufgabendialog für kreative Mensch-Roboter-Kollaboration veröffentlicht."
+      }
+    }
+  ],
+  "creative": [
+    {
+      "id": "piano",
+      "title": {
+        "en": "Piano",
+        "zh": "钢琴",
+        "de": "Klavier"
+      },
+      "caption": {
+        "en": "A place for selected performances and music notes.",
+        "zh": "用于展示精选演奏与音乐笔记。",
+        "de": "Ein Raum für ausgewählte Performances und Musiknotizen."
+      },
+      "image": "/media/music/piano-music-placeholder.jpg"
+    },
+    {
+      "id": "art",
+      "title": {
+        "en": "Visual art",
+        "zh": "视觉艺术",
+        "de": "Visuelle Kunst"
+      },
+      "caption": {
+        "en": "Paintings, drawings, and AI-art pieces can be curated here.",
+        "zh": "绘画、手绘与 AI 艺术作品可以在这里精选展示。",
+        "de": "Malerei, Zeichnungen und KI-Kunst können hier kuratiert werden."
+      },
+      "image": "/media/art/soft-studio-placeholder.jpg"
+    },
+    {
+      "id": "life",
+      "title": {
+        "en": "Life notes",
+        "zh": "生活笔记",
+        "de": "Persönliche Notizen"
+      },
+      "caption": {
+        "en": "A small optional section for warm personal context, kept separate from the main research story.",
+        "zh": "一个可选的小型生活部分，与主研究叙事分开。",
+        "de": "Ein optionaler kleiner persönlicher Bereich, getrennt von der Hauptforschungsgeschichte."
+      },
+      "image": "/media/hero/jingwen-flowers-hero.jpg"
+    }
+  ]
+}

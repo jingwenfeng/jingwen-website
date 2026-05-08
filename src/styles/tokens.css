@@ -1,0 +1,8 @@
+
+:root{
+  --cream:#FFF8F1; --blush:#F6C8D5; --petal:#FFE6EF; --blue:#DDEEFF; --sage:#D8E8D2; --gold:#D8B46A;
+  --ink:#243044; --slate:#667085; --card:rgba(255,255,255,.84); --border:rgba(36,48,68,.12);
+  --shadow:0 24px 70px rgba(36,48,68,.12); --soft-shadow:0 12px 36px rgba(36,48,68,.08);
+  --radius:28px; --max:1180px; --serif:"Cormorant Garamond","Playfair Display",Georgia,serif; --sans:Inter,"Noto Sans",system-ui,-apple-system,Segoe UI,sans-serif;
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth} 

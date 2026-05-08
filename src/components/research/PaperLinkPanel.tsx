@@ -1,0 +1,1 @@
+export function PaperLinkPanel({links}:{links:{href:string;label:string}[]}) { return <div className="link-panel">{links.map(l => <a className="btn btn-secondary" key={l.href} href={l.href}>{l.label}</a>)}</div>; }

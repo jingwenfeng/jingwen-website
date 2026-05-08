@@ -1,0 +1,5 @@
+import type { Language } from '../i18n/i18n';
+import { localized, translate } from '../i18n/i18n';
+
+import { profile } from '../content/profile';
+export function ContactPage({ language }: { language: Language }) { return <section className="section"><div className="container"><span className="eyebrow">{translate(language,'contact.eyebrow')}</span><h1 className="section-title">{translate(language,'contact.title')}</h1><p className="section-intro">{translate(language,'contact.intro')}</p><div className="grid grid-2 detail-block"><div className="card contact-list"><a href={`mailto:${profile.email}`}>{translate(language,'contact.email')}: {profile.email}</a><a href={profile.links.github}>{translate(language,'contact.github')}</a><a href={profile.links.linkedin}>{translate(language,'contact.linkedin')}</a><a href={profile.links.instagram}>{translate(language,'contact.instagram')}</a><a href={profile.links.resume}>{translate(language,'contact.resume')}</a></div><div className="card"><h2 className="section-title">{translate(language,'home.ribbon.title')}</h2><p>{translate(language,'home.ribbon.text')}</p></div></div></div></section>; }

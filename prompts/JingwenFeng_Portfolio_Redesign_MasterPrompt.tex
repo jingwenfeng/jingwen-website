@@ -1,0 +1,760 @@
+% !TEX program = xelatex
+\documentclass[11pt]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{setspace}
+\setmainfont{TeX Gyre Pagella}
+\setsansfont{TeX Gyre Heros}
+\setCJKmainfont{Noto Serif CJK SC}
+\hypersetup{colorlinks=true, linkcolor=blue, urlcolor=blue}
+\setlist[itemize]{leftmargin=1.3em, itemsep=0.25em}
+\setlist[enumerate]{leftmargin=1.4em, itemsep=0.25em}
+\renewcommand{\arraystretch}{1.2}
+\newcommand{\file}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\folder}[1]{\texttt{\detokenize{#1}/}}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{Jingwen Feng Portfolio Redesign}
+\rhead{Master Planning Prompt}
+\cfoot{\thepage}
+\title{Jingwen Feng Portfolio Website Redesign\\\large Cute + Professional, Multilingual, Responsive, GitHub + DigitalOcean Ready}
+\author{Prompt file name: \file{JingwenFeng_Portfolio_Redesign_MasterPrompt.tex}}
+\date{Target repository/new folder: \file{jingwen-feng-portfolio-2026}}
+
+\begin{document}
+\maketitle
+\onehalfspacing
+
+\section*{Important Use Instruction}
+This document is a complete planning prompt for redesigning Jingwen Feng's personal portfolio website. It should be used later with the uploaded resume, project papers, existing website archive, and the new hero photo. Do not write production code until Jingwen explicitly asks for implementation. When implementation begins, follow this plan exactly unless Jingwen requests a change.
+
+\section{Project Identity and Repository Naming}
+\begin{itemize}
+    \item \textbf{New GitHub repository / local folder name:} \file{jingwen-feng-portfolio-2026}
+    \item \textbf{Prompt file name:} \file{JingwenFeng_Portfolio_Redesign_MasterPrompt.tex}
+    \item \textbf{Site identity:} Jingwen Feng --- Applied Mathematics, Machine Learning, Human-Robot Interaction, Music AI, Art, and multilingual creative research.
+    \item \textbf{Primary language:} English.
+    \item \textbf{Secondary languages:} Chinese and German, selectable from the top navigation at all viewport sizes.
+    \item \textbf{Design phrase:} cute + professional. The site should feel warm, elegant, soft, intelligent, artistic, and research-focused. It must not feel childish, cluttered, or like a generic template.
+    \item \textbf{Deployment target:} GitHub repository deployed through DigitalOcean App Platform as a static web app, with a clean build output and no private files committed.
+\end{itemize}
+
+\section{Main Website Goal}
+Build a polished personal portfolio that presents Jingwen as a mathematically rigorous, creative, international, multilingual AI researcher. The website must combine academic credibility with a soft visual personality. It should foreground updated research projects, publications, technical skills, creative identity, music, art, and contact links. The homepage should immediately show: who Jingwen is, what she works on, what makes her unique, and how to view her resume, GitHub, LinkedIn, publications, projects, art, and music.
+
+\section{Content Facts to Preserve}
+\subsection{Profile}
+\begin{itemize}
+    \item Name: Jingwen Feng.
+    \item Professional summary: M.S. Applied Mathematics with a Machine Learning / AI focus; strong background in mathematical modeling, ML systems, and research-driven engineering.
+    \item Education: Tufts University, M.S. Applied Mathematics, focus on Machine Learning, Sep 2023--Dec 2025. University of Massachusetts Boston, B.S. Mathematics and B.S. Computer Science, Summa Cum Laude, Sep 2020--May 2023.
+    \item Coursework to highlight: Machine Learning, AI, NLP, Algorithms, Data Structures, Probability, Approximation Theory in Machine Learning, Human-Robot Interaction, Math in AI.
+    \item Skills to highlight: Python, NumPy, Pandas, Matplotlib, Scikit-Learn, PyTorch, TensorFlow, Transformers, pretty-midi, Deep Learning, Neural Network Approximation Theory, Mathematical Modeling, Java, MATLAB, C, SQL, JavaScript, HTML/CSS, R, Mathematica, spaCy, Git, Dash, Human-Robot Interaction.
+    \item Languages: English, Chinese, German.
+    \item Creative arts: piano, visual art, painting, AI art.
+\end{itemize}
+
+\subsection{Publication and Research Updates}
+\begin{itemize}
+    \item \textbf{Towards Human-Robot Co-Creative Collaboration Through Interactive Task Dialogue}: show this as a real publication, not just a class project. Use title casing exactly. Date badge: ``ICSR + AI 2024 \textperiodcentered{} Oct 24, 2024.'' Also mention Springer first-online publication if a detail page has a formal citation. This project was with teammates/coauthors. Present it as human-robot creative collaboration, mixed-initiative task dialogue, LLM + symbolic reasoning, DIARC architecture, and cake-decoration task with robot arm.
+    \item \textbf{Geometry-Routed Convex Realization of Beethoven 4-Note Motifs}: show as ``Spring 2026 Course Final Project / Research Manuscript, preparing submission to professor.'' It is not an external publication yet. Emphasize D5 simplex geometry, spectral clustering, convex hull, barycentric anchors, and routed sentence realization.
+    \item \textbf{Next Note Prediction with Beethoven-Style Motif Modeling}: show as ``Fall 2025 Research Prototype.'' The polynomial motif approach was an important exploration but the result was not fully stable; present honestly. Mention that the system learned Beethoven-style motifs and attempted next-pitch, duration, and next-motif modeling, but generation quality was inconsistent.
+    \item \textbf{Humanitarian Early Warning via Spectral Graph Diffusion}: show as ongoing 2026 work. Emphasize spatiotemporal civilian-impact forecasting, spectral graph diffusion, sparse convex inverse problems, graph-based logistic modeling, Laplacian regularization, time-lag features, and calibrated probabilistic evaluation.
+    \item \textbf{Heart Disease Prediction System}: show as a 2024 applied ML project using KNN, SVM, Logistic Regression, Random Forest, PCA, cross-validation, and clinical prediction metrics. Link to GitHub if available.
+\end{itemize}
+
+\section{New Hero Photo Requirement}
+The new main photo should be the image Jingwen uploads with this prompt: Jingwen next to a large pastel flower arrangement. Save it during implementation as \file{public/media/hero/jingwen-flowers-hero.jpg}. Generate optimized derivatives such as \file{jingwen-flowers-hero.webp} and \file{jingwen-flowers-hero.avif}. Use the original only as the source asset.
+
+\begin{itemize}
+    \item Use the photo as the homepage hero image, not as a full-screen background that hides the face.
+    \item Crop with Jingwen's face visible and warm, and keep part of the flowers visible because the flowers support the cute + professional identity.
+    \item Use object-position so desktop shows Jingwen and flowers side by side; mobile should crop closer to Jingwen's face and upper flowers.
+    \item Add alt text: ``Jingwen Feng smiling beside a pastel flower arrangement.''
+    \item Do not over-filter the photo. Use only subtle warmth, very light contrast correction, and a soft rounded frame.
+\end{itemize}
+
+\section{Problems in the Current Website to Fix}
+The current site archive should be treated as content history, not as the design foundation. The new site must fix these problems:
+\begin{itemize}
+    \item Old root folder is named \file{html}; replace it with the clean repository name \file{jingwen-feng-portfolio-2026}.
+    \item Navigation repeats links and mixes page links with in-page anchors in a way that can break smooth scrolling.
+    \item Current homepage links to \file{script.js}, but the archive contains \file{scripts.js}; avoid mismatched file references.
+    \item Current script prevents default behavior for all \file{.nav-link} items, which can break links to separate HTML pages. New navigation must distinguish internal anchor scrolls from actual route changes.
+    \item Current design relies on floats, fixed image dimensions, inline CSS, repeated nav blocks, and Bootstrap mixed with custom CSS. Replace with one consistent component system.
+    \item Old project structure places Java files, videos, PDFs, images, payment page, puppy blog, and source code all in the root. New structure must separate public assets, content data, components, routes, and legacy redirects.
+    \item Remove or archive non-professional public sections such as \file{payment.html}. A personal portfolio should not foreground payment methods.
+    \item Large \file{.mov} files should not be loaded directly in the main site without compression, poster images, captions, and lazy loading.
+    \item Remove \file{.DS_Store}, \file{__pycache__}, \file{.idea}, and accidental server/private-looking files such as \file{root@67.207.72.108}.
+\end{itemize}
+
+\section{Recommended Technology Direction}
+Use a modern static-site-friendly front-end architecture. Preferred direction: Vite + React + TypeScript + CSS Modules or plain CSS token files + i18next-style translation data. The site should build into a \file{dist/} folder suitable for DigitalOcean App Platform static-site deployment. Do not add a backend unless Jingwen requests forms, blog CMS, authentication, or server features.
+
+\section{Complete Folder and File Plan}
+\subsection{Top-Level Folder Tree}
+\begin{verbatim}
+jingwen-feng-portfolio-2026/
+  README.md
+  package.json
+  package-lock.json
+  index.html
+  vite.config.ts
+  tsconfig.json
+  eslint.config.js
+  .gitignore
+  .env.example
+  do-app.yaml
+  prompts/
+    JingwenFeng_Portfolio_Redesign_MasterPrompt.tex
+  public/
+    favicon.svg
+    robots.txt
+    sitemap.xml
+    og-image.jpg
+    downloads/
+      Jingwen_Feng_Resume.pdf
+    papers/
+      towards-human-robot-creative-collaboration.pdf
+      geometry-routed-convex-realization-beethoven.pdf
+      next-note-prediction-beethoven-style.pdf
+    media/
+      hero/
+        jingwen-flowers-hero.jpg
+        jingwen-flowers-hero.webp
+        jingwen-flowers-hero.avif
+      projects/
+        hri-robot-task-dialogue.jpg
+        beethoven-d5-simplex.png
+        beethoven-routed-errors.png
+        next-note-generated-score.png
+        heart-disease-model-card.png
+        humanitarian-graph-diffusion.png
+      art/
+      music/
+      legacy/
+    legacy-redirects/
+      academic.html
+      art-portfolio.html
+      drawings.html
+      ai-art.html
+      music.html
+      puppy.html
+      payment.html
+  src/
+    main.tsx
+    App.tsx
+    routes/
+      HomePage.tsx
+      AboutPage.tsx
+      ResearchPage.tsx
+      ProjectDetailPage.tsx
+      CreativePage.tsx
+      UpdatesPage.tsx
+      ContactPage.tsx
+      NotFoundPage.tsx
+    components/
+      layout/
+        SiteShell.tsx
+        Header.tsx
+        Footer.tsx
+        MobileNav.tsx
+        LanguageSwitcher.tsx
+      home/
+        Hero.tsx
+        ProfileSnapshot.tsx
+        FeaturedResearch.tsx
+        UpdatesPreview.tsx
+        CreativePreview.tsx
+        ContactRibbon.tsx
+      research/
+        PublicationCard.tsx
+        ProjectCard.tsx
+        ProjectDetailHeader.tsx
+        MetricPill.tsx
+        PaperLinkPanel.tsx
+      creative/
+        ArtGallery.tsx
+        MusicGallery.tsx
+        MediaCard.tsx
+      ui/
+        Button.tsx
+        Card.tsx
+        Badge.tsx
+        SectionHeading.tsx
+        IconLink.tsx
+        ResponsiveImage.tsx
+    content/
+      profile.ts
+      navigation.ts
+      education.ts
+      skills.ts
+      publications.ts
+      projects.ts
+      updates.ts
+      creative.ts
+      links.ts
+    i18n/
+      i18n.ts
+      locales/
+        en.json
+        zh.json
+        de.json
+    styles/
+      tokens.css
+      global.css
+      layout.css
+      components.css
+      utilities.css
+    lib/
+      routes.ts
+      seo.ts
+      assetPaths.ts
+      dateFormat.ts
+    hooks/
+      usePreferredLanguage.ts
+      useReducedMotion.ts
+    types/
+      content.ts
+      language.ts
+  scripts/
+    optimize-images.ts
+    validate-translations.ts
+    generate-sitemap.ts
+  docs/
+    content-audit.md
+    deployment-notes.md
+    translation-guide.md
+\end{verbatim}
+
+\subsection{Folder Purposes}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.28\textwidth}>{\raggedright\arraybackslash}p{0.68\textwidth}}
+\textbf{Folder} & \textbf{Purpose} \\\hline
+\folder{prompts} & Stores the planning prompt. Keep \file{JingwenFeng_Portfolio_Redesign_MasterPrompt.tex} here so future AI or human developers can understand design intent, content rules, and folder structure. \\
+\folder{public} & Stores files served directly by the deployed site: favicon, resume PDF, paper PDFs, images, robots file, sitemap, Open Graph image, and legacy redirects. No source code logic should live here except static redirect pages. \\
+\folder{public/downloads} & Stores the current resume PDF with a professional file name. The resume link in the website should point here. \\
+\folder{public/papers} & Stores uploaded/approved paper PDFs. Each paper should have a clean kebab-case filename, not a long upload name with spaces and parentheses. \\
+\folder{public/media/hero} & Stores the new hero photo and optimized variants. The hero component should load responsive versions from here. \\
+\folder{public/media/projects} & Stores project images, paper figures, thumbnails, score snippets, graph illustrations, and HRI robot visuals. \\
+\folder{public/media/art} & Stores selected art images only after compression and curation. Do not dump every old image without selection. \\
+\folder{public/media/music} & Stores compressed music performance videos, poster images, or links/embeds. Avoid huge raw MOV files on the main page. \\
+\folder{public/media/legacy} & Stores archived old assets that may be useful but should not appear as primary content unless intentionally selected. \\
+\folder{public/legacy-redirects} & Stores old HTML redirect files for previous URLs. These files protect old links after the redesign. \\
+\folder{src/routes} & Stores page-level route components. Each route should be responsible for page composition, not for raw content data. \\
+\folder{src/components} & Stores reusable visual components. Components should be grouped by purpose: layout, home, research, creative, and general UI. \\
+\folder{src/content} & Stores structured content objects in English source form. This prevents hard-coded project text scattered across components. \\
+\folder{src/i18n/locales} & Stores translation dictionaries for English, Chinese, and German. Every visible UI string should come from these files or translated content fields. \\
+\folder{src/styles} & Stores global CSS, design tokens, layout helpers, and shared component styling. The style system should be centralized. \\
+\folder{src/lib} & Stores small utilities for routes, SEO metadata, assets, and dates. \\
+\folder{src/hooks} & Stores React hooks for language preference, reduced motion, and later user-experience features. \\
+\folder{src/types} & Stores TypeScript types for projects, publications, updates, links, languages, and creative media. \\
+\folder{scripts} & Stores local maintenance scripts for image optimization, translation validation, and sitemap generation. \\
+\folder{docs} & Stores non-code documentation: content audit, deployment notes, and translation guide. \\
+\end{longtable}
+
+\section{Detailed File Responsibilities}
+\subsection{Root Files}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.32\textwidth}>{\raggedright\arraybackslash}p{0.64\textwidth}}
+\textbf{File} & \textbf{Detailed responsibility} \\\hline
+\file{README.md} & Explain the project purpose, setup commands, build command, deployment target, folder structure, and content update workflow. Include a short note that this is Jingwen Feng's multilingual portfolio and not a generic template. \\
+\file{package.json} & Define project scripts such as dev, build, preview, lint, validate-translations, optimize-images, and generate-sitemap. Keep dependencies minimal. \\
+\file{package-lock.json} & Lock exact dependency versions once implementation begins. Commit this for reproducible builds. \\
+\file{index.html} & The static HTML entry point. It should contain the root div for the app, language-neutral fallback metadata, viewport settings, and links to favicon/OG basics. It should not contain full page content. \\
+\file{vite.config.ts} & Configure static build output, asset handling, and any path aliases. Ensure output goes to \file{dist/}. \\
+\file{tsconfig.json} & Configure TypeScript strictness and path aliases. \\
+\file{eslint.config.js} & Enforce basic code quality once implementation starts. \\
+\file{.gitignore} & Exclude \file{node_modules/}, \file{dist/}, \file{.env}, OS files, cache files, old \file{.DS_Store}, old Python caches, and local logs. \\
+\file{.env.example} & List optional environment variables only if needed, such as analytics IDs. Never include secrets. \\
+\file{do-app.yaml} & DigitalOcean App Platform app specification placeholder. It should describe a static site, GitHub source branch, build command, and output directory, but must not include secrets. \\
+\end{longtable}
+
+\subsection{Public Files and Assets}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.32\textwidth}>{\raggedright\arraybackslash}p{0.64\textwidth}}
+\textbf{File} & \textbf{Detailed responsibility} \\\hline
+\file{public/favicon.svg} & A simple custom favicon combining a soft flower/petal motif with a mathematical curve or small initial ``J''. Should look elegant at small size. \\
+\file{public/robots.txt} & Allow search engine crawling and point to the sitemap. \\
+\file{public/sitemap.xml} & List canonical routes: home, about, research, individual project pages, creative, updates, and contact. Regenerate when routes change. \\
+\file{public/og-image.jpg} & Social preview image for LinkedIn/GitHub sharing. Use hero photo crop plus name and tagline in a clean layout. \\
+\file{public/downloads/Jingwen_Feng_Resume.pdf} & Current resume download. Link text should be ``Download Resume'' / ``简历下载'' / ``Lebenslauf herunterladen''. \\
+\file{public/papers/towards-human-robot-creative-collaboration.pdf} & PDF for the HRI publication or a link panel pointing to official Springer/HRI Lab source. If the PDF is not meant to be publicly hosted, remove it and link externally. \\
+\file{public/papers/geometry-routed-convex-realization-beethoven.pdf} & PDF for the Spring 2026 Geometry-Routed Beethoven project. Mark status clearly as class final project / manuscript, not publication. \\
+\file{public/papers/next-note-prediction-beethoven-style.pdf} & PDF for the Fall 2025 Beethoven next-note project. Mark as research prototype with limitations. \\
+\file{public/media/hero/jingwen-flowers-hero.jpg} & Original hero image source from the new uploaded photo. \\
+\file{public/media/hero/jingwen-flowers-hero.webp} and \file{.avif} & Optimized hero formats. Use with responsive image support. \\
+\file{public/media/projects/hri-robot-task-dialogue.jpg} & Project thumbnail for the human-robot collaboration paper. Use a robot arm/cake task image if approved. \\
+\file{public/media/projects/beethoven-d5-simplex.png} & Thumbnail or figure for Geometry-Routed Convex Realization. Prefer a clean D5 simplex or motif geometry figure. \\
+\file{public/media/projects/beethoven-routed-errors.png} & Optional detail figure for routed sentence model results. Use in detail page, not homepage. \\
+\file{public/media/projects/next-note-generated-score.png} & Score snippet or generated music visual for Beethoven next-note project. Include caption that it is experimental. \\
+\file{public/media/projects/heart-disease-model-card.png} & Simple clinical ML card illustration, no scary medical imagery. \\
+\file{public/media/projects/humanitarian-graph-diffusion.png} & Abstract graph/map visualization for humanitarian early warning project. Avoid using real crisis imagery unless approved and ethically sourced. \\
+\end{longtable}
+
+\subsection{Application Entry Files}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.32\textwidth}>{\raggedright\arraybackslash}p{0.64\textwidth}}
+\textbf{File} & \textbf{Detailed responsibility} \\\hline
+\file{src/main.tsx} & Mount the React app, initialize translations, import global styles, and wrap the app with any providers. No page content should be hard-coded here. \\
+\file{src/App.tsx} & Define the app-level router and page routes. It should use \file{SiteShell.tsx} so every page shares header, language selector, footer, skip link, and consistent layout. \\
+\file{src/lib/routes.ts} & Store route constants such as \file{/}, \file{/about}, \file{/research}, \file{/research/:slug}, \file{/creative}, \file{/updates}, and \file{/contact}. This avoids typo-prone string routes. \\
+\file{src/lib/seo.ts} & Generate localized SEO metadata: page title, description, canonical URL, Open Graph title, image, and language alternates. \\
+\file{src/lib/assetPaths.ts} & Centralize paths to resume, papers, hero images, project images, art thumbnails, and music posters. \\
+\file{src/lib/dateFormat.ts} & Format dates consistently in English, Chinese, and German. \\
+\end{longtable}
+
+\subsection{Route Files}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.32\textwidth}>{\raggedright\arraybackslash}p{0.64\textwidth}}
+\textbf{File} & \textbf{Detailed responsibility} \\\hline
+\file{src/routes/HomePage.tsx} & Compose the homepage: hero, profile snapshot, featured research, latest updates, creative preview, and contact ribbon. It should feel like a polished landing page, not a long plain resume. \\
+\file{src/routes/AboutPage.tsx} & Present biography, education, skills, multilingual background, creative background, and the bridge between mathematics, AI, robotics, music, and art. \\
+\file{src/routes/ResearchPage.tsx} & Present publications and projects in a filterable or grouped format: Publications, Current Research, Music AI, Human-Robot Interaction, Applied ML, Archive. \\
+\file{src/routes/ProjectDetailPage.tsx} & Render details based on project slug. Include overview, role, date/status, methods, results, visuals, links, and honest limitations. \\
+\file{src/routes/CreativePage.tsx} & Present art, AI art, painting, and music with curated galleries. It should support Jingwen's artistic identity without distracting from professional research. \\
+\file{src/routes/UpdatesPage.tsx} & Timeline of professional updates: publication, project milestones, LinkedIn post summaries if Jingwen provides them, resume updates, and selected creative milestones. Never fabricate LinkedIn posts. \\
+\file{src/routes/ContactPage.tsx} & Contact links: email, GitHub, LinkedIn, Instagram art account if desired, resume download. Remove payment methods from primary navigation. \\
+\file{src/routes/NotFoundPage.tsx} & Friendly 404 page with cute professional tone and links back to Home, Research, Creative, and Contact. \\
+\end{longtable}
+
+\subsection{Layout Components}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.32\textwidth}>{\raggedright\arraybackslash}p{0.64\textwidth}}
+\textbf{File} & \textbf{Detailed responsibility} \\\hline
+\file{src/components/layout/SiteShell.tsx} & Wrap pages with skip link, header, main landmark, footer, and global decorative background elements. Must be accessible and responsive. \\
+\file{src/components/layout/Header.tsx} & Sticky or softly floating top header. Include Jingwen Feng wordmark, nav links, resume button, GitHub/LinkedIn icon links, and language selector. On scroll, slightly reduce height and add soft blur background. \\
+\file{src/components/layout/MobileNav.tsx} & Mobile menu opened by an accessible button. It should include language selector at top, nav links, and contact/resume links. Must trap focus while open and close on route change. \\
+\file{src/components/layout/LanguageSwitcher.tsx} & Top language selector with labels: EN, 中文, DE. It must be keyboard accessible, preserve current route, persist selected language in local storage, and update document language attribute. \\
+\file{src/components/layout/Footer.tsx} & Footer with short tagline, quick links, contact links, copyright, language links, and a small cute detail such as ``made with math, music, and flowers'' in localized text. \\
+\end{longtable}
+
+\subsection{Home Components}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.32\textwidth}>{\raggedright\arraybackslash}p{0.64\textwidth}}
+\textbf{File} & \textbf{Detailed responsibility} \\\hline
+\file{src/components/home/Hero.tsx} & Main hero section. Use two-column layout on desktop: left text and CTAs, right rounded hero photo. On mobile, image appears below or above text depending on best crop. Include headline, subtitle, badges, CTA buttons, and small status pills. \\
+\file{src/components/home/ProfileSnapshot.tsx} & Compact cards for education, languages, core skills, research areas, and creative interests. Use icons sparingly. \\
+\file{src/components/home/FeaturedResearch.tsx} & Highlight three strongest items: HRI publication, Geometry-Routed Beethoven project, and Beethoven next-note prototype. Include cards with status badges and links. \\
+\file{src/components/home/UpdatesPreview.tsx} & Show 3--4 latest updates. Include ``View all updates'' link. If LinkedIn posts are unavailable, use manually provided updates only. \\
+\file{src/components/home/CreativePreview.tsx} & Show Jingwen's art/music identity with 2--3 curated thumbnails and a soft transition into the Creative page. \\
+\file{src/components/home/ContactRibbon.tsx} & End homepage with a professional CTA that points to contact/resume buttons without employment-availability language. \\
+\end{longtable}
+
+\subsection{Research Components}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.32\textwidth}>{\raggedright\arraybackslash}p{0.64\textwidth}}
+\textbf{File} & \textbf{Detailed responsibility} \\\hline
+\file{src/components/research/PublicationCard.tsx} & Special card for peer-reviewed/publication items. Must show venue, date, coauthors, concise abstract, role/keywords, DOI or official source link, and PDF/source button. \\
+\file{src/components/research/ProjectCard.tsx} & General project card with title, date, status, tags, image, one-sentence summary, result highlights, and detail link. Cards should be equal height on desktop and readable on mobile. \\
+\file{src/components/research/ProjectDetailHeader.tsx} & Hero header for each project detail page. Include project image, title, status badge, date, role, tags, and key links. \\
+\file{src/components/research/MetricPill.tsx} & Small pill for metrics such as 386 motifs, 97.06\% assigned ratio, silhouette 0.7039, 0.81 next-pitch accuracy, 0.14 beat MAE. Metrics must be sourced from project content and never invented. \\
+\file{src/components/research/PaperLinkPanel.tsx} & Reusable panel for paper PDF, official publication, GitHub, demo, poster, or slides links. \\
+\end{longtable}
+
+\subsection{Creative Components}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.32\textwidth}>{\raggedright\arraybackslash}p{0.64\textwidth}}
+\textbf{File} & \textbf{Detailed responsibility} \\\hline
+\file{src/components/creative/ArtGallery.tsx} & Curated gallery for paintings, drawings, and AI art. Use masonry or responsive grid only if accessibility and loading remain good. Provide alt text and captions. \\
+\file{src/components/creative/MusicGallery.tsx} & Curated music performance section. Use compressed videos or external embeds with poster thumbnails. Do not auto-play audio. \\
+\file{src/components/creative/MediaCard.tsx} & Shared visual card for art and music media with thumbnail, title, caption, year, and optional modal/detail link. \\
+\end{longtable}
+
+\subsection{UI Components}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.32\textwidth}>{\raggedright\arraybackslash}p{0.64\textwidth}}
+\textbf{File} & \textbf{Detailed responsibility} \\\hline
+\file{src/components/ui/Button.tsx} & Primary, secondary, ghost, and icon button variants. Rounded, elegant, accessible focus rings. \\
+\file{src/components/ui/Card.tsx} & Base card component with soft background, subtle border, rounded corners, and optional hover lift. \\
+\file{src/components/ui/Badge.tsx} & Small labels for project type, status, venue, language, and technology. Colors should use design tokens. \\
+\file{src/components/ui/SectionHeading.tsx} & Consistent section headings with eyebrow text, heading, short intro, and optional decorative flower/curve accent. \\
+\file{src/components/ui/IconLink.tsx} & Accessible icon links for GitHub, LinkedIn, email, external paper, and resume. Must include visible label or aria label. \\
+\file{src/components/ui/ResponsiveImage.tsx} & Handles optimized image sources, width/height, lazy loading, alt text, and object-position. \\
+\end{longtable}
+
+\subsection{Content Files}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.32\textwidth}>{\raggedright\arraybackslash}p{0.64\textwidth}}
+\textbf{File} & \textbf{Detailed responsibility} \\\hline
+\file{src/content/profile.ts} & Store name, tagline, short bio, long bio, contact email, GitHub, LinkedIn, Instagram art link, location if desired, and resume path. \\
+\file{src/content/navigation.ts} & Store nav item keys and routes. Nav labels must come from translations. \\
+\file{src/content/education.ts} & Store education entries with school, degree, date range, focus, location, and honors. \\
+\file{src/content/skills.ts} & Store grouped skills: ML/AI, Math/Modeling, Programming, Tools, HRI, Languages, Arts. \\
+\file{src/content/publications.ts} & Store publication data. Include HRI publication with title, coauthors, venue, date, official links, tags, summary, and contribution. \\
+\file{src/content/projects.ts} & Store project cards and detail-page content. Include status fields so the site can distinguish publication, current project, course final, prototype, and archive. \\
+\file{src/content/updates.ts} & Store manually curated updates. Use this for LinkedIn-post-like updates only when Jingwen provides text or confirms details. \\
+\file{src/content/creative.ts} & Store selected art/music media entries, captions, years, alt text, and source paths. \\
+\file{src/content/links.ts} & Store external links in one place: LinkedIn, GitHub, Springer, HRI Lab, GitHub project repository, Instagram, email. \\
+\end{longtable}
+
+\subsection{Translation Files}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.32\textwidth}>{\raggedright\arraybackslash}p{0.64\textwidth}}
+\textbf{File} & \textbf{Detailed responsibility} \\\hline
+\file{src/i18n/i18n.ts} & Initialize language resources, default to English, detect saved preference, and fall back gracefully. \\
+\file{src/i18n/locales/en.json} & English source text. This is the canonical language. \\
+\file{src/i18n/locales/zh.json} & Chinese translation. Use polished Simplified Chinese, professional but warm. Do not translate technical terms incorrectly; keep common abbreviations like AI, ML, HRI, LLM with Chinese explanations where useful. \\
+\file{src/i18n/locales/de.json} & German translation. Use polished professional German. Keep terms such as Machine Learning, Human-Robot Interaction, and Transformer readable; add German phrasing around them. \\
+\file{scripts/validate-translations.ts} & Verify every key in English exists in Chinese and German. Fail build if translation keys are missing. \\
+\file{docs/translation-guide.md} & Explain translation tone, terminology choices, and how to add new translations. \\
+\end{longtable}
+
+\section{Page-by-Page Content Plan}
+\subsection{Home Page}
+\textbf{Purpose:} make a strong first impression. It should tell visitors that Jingwen is a serious ML/math researcher with a warm artistic identity.
+
+\textbf{Hero text, English draft:}
+\begin{quote}
+\textbf{Jingwen Feng}\\
+Applied mathematics and machine learning researcher building interpretable AI at the intersection of music, robotics, and human-centered systems.\\
+I connect geometric modeling, neural networks, and creative technology --- from Beethoven motif geometry to human-robot co-creative dialogue.
+\end{quote}
+
+\textbf{Hero text, Chinese draft:}
+\begin{quote}
+\textbf{冯靖雯}\\
+应用数学与机器学习研究者，专注于可解释 AI、音乐建模、机器人交互与以人为中心的智能系统。\\
+我希望把几何建模、神经网络与创意技术连接起来 --- 从贝多芬动机几何到人机共创对话。
+\end{quote}
+
+\textbf{Hero text, German draft:}
+\begin{quote}
+\textbf{Jingwen Feng}\\
+Forscherin in angewandter Mathematik und Machine Learning mit Fokus auf interpretierbare KI, Musikmodellierung, Robotik-Interaktion und menschenzentrierte Systeme.\\
+Ich verbinde geometrische Modellierung, neuronale Netze und kreative Technologien --- von Beethoven-Motivgeometrie bis zu ko-kreativem Mensch-Roboter-Dialog.
+\end{quote}
+
+\textbf{Homepage sections:}
+\begin{enumerate}
+    \item Hero with photo, tagline, language selector in header, resume/GitHub/LinkedIn buttons.
+    \item ``Research Focus'' cards: Music AI, Human-Robot Interaction, Mathematical ML, Humanitarian AI.
+    \item Featured work: HRI publication, Geometry-Routed Beethoven, Beethoven Next-Note prototype.
+    \item Selected metrics strip: 386 motifs, 82,316 accepted Beethoven 4-note sentences, 97.06\% assigned ratio, ICSR + AI 2024 publication, English/Chinese/German.
+    \item Latest updates timeline preview.
+    \item Creative preview: piano + art + AI art.
+    \item Contact ribbon.
+\end{enumerate}
+
+\subsection{About Page}
+\textbf{Purpose:} provide a more personal but professional biography.
+\begin{itemize}
+    \item Start with a warm first-person biography.
+    \item Explain international background: China, Germany, Boston.
+    \item Explain academic identity: math + CS + ML/AI.
+    \item Explain creative identity: piano, visual art, painting, AI-generated art.
+    \item Include education cards and skill groups.
+    \item Include a ``How I work'' section: mathematically careful, research-driven, creative, honest about limitations.
+\end{itemize}
+
+\subsection{Research Page}
+\textbf{Purpose:} this should be the most important professional page. It should be easy for professors, recruiters, collaborators, and classmates to understand the depth of the work.
+\begin{itemize}
+    \item Use tabs or sections: Publications, Current Research, Music AI, Applied ML, Archive.
+    \item First card must be the HRI publication.
+    \item Current project card should be Geometry-Routed Convex Realization.
+    \item Beethoven Next-Note should be framed as a Fall 2025 prototype/earlier stage that motivated later geometry-routed work.
+    \item Use honest status badges such as ``Publication'', ``Spring 2026 final project'', ``Ongoing'', ``Prototype'', and ``Archive''.
+\end{itemize}
+
+\subsection{Project Detail Pages}
+Each major project should have its own route and slug:
+\begin{itemize}
+    \item \file{/research/human-robot-creative-collaboration}
+    \item \file{/research/geometry-routed-beethoven-motifs}
+    \item \file{/research/beethoven-next-note-prediction}
+    \item \file{/research/humanitarian-early-warning-graph-diffusion}
+    \item \file{/research/heart-disease-prediction}
+\end{itemize}
+
+Each project detail page should contain:
+\begin{enumerate}
+    \item Title, date, status, role, collaborators, and tags.
+    \item Short summary in 2--3 sentences.
+    \item Research question.
+    \item Methods.
+    \item Results and metrics.
+    \item What Jingwen contributed or learned.
+    \item Honest limitations.
+    \item Links to paper, GitHub, official publication, or resume.
+    \item Visual figure or diagram.
+\end{enumerate}
+
+\subsection{Creative Page}
+\textbf{Purpose:} preserve Jingwen's cute/art/music identity while keeping the professional website coherent.
+\begin{itemize}
+    \item Divide into ``Piano'', ``Visual Art'', ``AI Art'', and optional ``Life''.
+    \item Use curated images/videos rather than dumping every file.
+    \item Keep captions warm and elegant.
+    \item Avoid payment content.
+    \item If puppy/life content remains, make it a small optional personal section, not a main nav item.
+\end{itemize}
+
+\subsection{Updates Page}
+\textbf{Purpose:} replace an unfinished blog with professional updates.
+\begin{itemize}
+    \item Add updates manually. Do not scrape or invent LinkedIn posts.
+    \item Suggested updates: ICSR + AI 2024 publication; Spring 2026 Geometry-Routed project; Fall 2025 Beethoven Next-Note prototype; resume update; selected art/music milestones.
+    \item Each update should have date, title, category, short text, optional link, and optional image.
+\end{itemize}
+
+\subsection{Contact Page}
+\textbf{Purpose:} provide clean professional contact options.
+\begin{itemize}
+    \item Include email, GitHub, LinkedIn, resume download, and optional Instagram art account.
+    \item Use friendly CTA text.
+    \item Do not include payment method as a prominent public page.
+\end{itemize}
+
+\section{Project Content Card Drafts}
+\subsection{HRI Publication Card}
+\textbf{Title:} Towards Human-Robot Co-Creative Collaboration Through Interactive Task Dialogue\\
+\textbf{Badge:} Publication \textperiodcentered{} ICSR + AI 2024 \textperiodcentered{} Oct 24, 2024\\
+\textbf{Short description:} A mixed-initiative human-robot collaboration study where a robot arm supports a creative cake-decorating task through interactive dialogue, suggestion modes, and task-specific reasoning.\\
+\textbf{Tags:} Human-Robot Interaction, LLMs, Neuro-Symbolic AI, DIARC, User Study, Mixed-Initiative Co-Creation\\
+\textbf{Detail emphasis:} This is the most formal publication item. Show coauthors and official links. Mention that the system connects natural language task dialogue with robot actions and evaluates user experience, satisfaction, and perceived agent creativity.
+
+\subsection{Geometry-Routed Convex Realization Card}
+\textbf{Title:} Geometry-Routed Convex Realization of Beethoven 4-Note Motifs\\
+\textbf{Badge:} Spring 2026 Course Final Project \textperiodcentered{} Preparing submission to professor\\
+\textbf{Short description:} A geometric model of Beethoven 4-note motifs that maps sentences into a D5 simplex, discovers motif classes, studies global convex structure, and routes local motif realization through prototype, fiber, and barycentric models.\\
+\textbf{Metric pills:} 66 Beethoven MIDI pieces/movements; 82,316 accepted 4-note sentences; 386 motifs; 97.06\% assigned ratio; silhouette 0.7039.\\
+\textbf{Tags:} Music AI, Convex Geometry, Spectral Clustering, Barycentric Coordinates, D5 Simplex, PCA, Beethoven\\
+\textbf{Detail emphasis:} This is the most mathematically mature music AI project. It should visually feel like geometry + music: simplex diagram, soft music-note background, geometric cards.
+
+\subsection{Beethoven Next-Note Prediction Card}
+\textbf{Title:} Next Note Prediction with Beethoven-Style Motif Modeling\\
+\textbf{Badge:} Fall 2025 Research Prototype\\
+\textbf{Short description:} An experimental motif-based music generation system that used polynomial motif representations and Transformer-based pitch/duration/transition models to generate Beethoven-style phrases.\\
+\textbf{Honest result note:} The polynomial approach produced useful motif-learning experiments but the generation was not fully stable; this project should be shown as an important prototype that helped motivate the later Spring 2026 geometry-routed work.\\
+\textbf{Possible metric pills:} 0.95 motif assignment validation accuracy; 0.81 next-pitch validation accuracy; 0.89 next-motif transition validation accuracy; duration MAE 0.14 beats; one generated piece scored 6.67/10 in a small human evaluation.\\
+\textbf{Tags:} Music Generation, Transformers, Polynomial Features, Motif Modeling, PyTorch, Numerical Linear Algebra.
+
+\subsection{Humanitarian Early Warning Card}
+\textbf{Title:} Humanitarian Early Warning via Spectral Graph Diffusion\\
+\textbf{Badge:} 2026 Ongoing\\
+\textbf{Short description:} A graph-based early-warning system for humanitarian civilian-impact forecasting using spectral graph diffusion, sparse convex inverse problems, Laplacian regularization, and time-lag features.\\
+\textbf{Tags:} Spectral Graph Theory, Convex Optimization, PyTorch, Risk Forecasting, Calibrated Probability.
+
+\subsection{Heart Disease Prediction Card}
+\textbf{Title:} Heart Disease Prediction System\\
+\textbf{Badge:} 2024 Applied ML Project\\
+\textbf{Short description:} A clinical prediction pipeline comparing KNN, SVM, Logistic Regression, and Random Forest with feature standardization, train/test split, cross-validation, PCA, and classification metrics.\\
+\textbf{Tags:} Scikit-Learn, Statistical Modeling, KNN, SVM, Logistic Regression, Random Forest, PCA.
+
+\section{Navigation and Redirect Plan}
+\subsection{New Main Navigation}
+Top navigation should be consistent on all pages:
+\begin{itemize}
+    \item Home: \file{/}
+    \item About: \file{/about}
+    \item Research: \file{/research}
+    \item Creative: \file{/creative}
+    \item Updates: \file{/updates}
+    \item Contact: \file{/contact}
+    \item Resume button: \file{/downloads/Jingwen_Feng_Resume.pdf}
+    \item Language selector: EN / 中文 / DE at top right.
+\end{itemize}
+
+\subsection{Legacy Redirects}
+Old URLs should redirect to new routes so old links do not die. During implementation, create static redirect pages or route-level redirects according to the deployment method.
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.32\textwidth}>{\raggedright\arraybackslash}p{0.30\textwidth}>{\raggedright\arraybackslash}p{0.32\textwidth}}
+\textbf{Old file / route} & \textbf{New route} & \textbf{Reason} \\\hline
+\file{/index.html} & \file{/} & Canonical homepage. \\
+\file{/academic.html} & \file{/research} & Academic content becomes Research. \\
+\file{/art-portfolio.html} & \file{/creative#art} & Art portfolio becomes part of Creative page. \\
+\file{/drawings.html} & \file{/creative#drawings} & Drawings become a Creative subsection. \\
+\file{/ai-art.html} & \file{/creative#ai-art} & AI art becomes a Creative subsection. \\
+\file{/music.html} & \file{/creative#music} & Music becomes a Creative subsection. \\
+\file{/puppy.html} & \file{/creative#life} or \file{/about#life} & Optional personal content, not a main professional page. \\
+\file{/payment.html} & \file{/contact} & Payment method should not be a primary public portfolio route. \\
+\file{/pdfs/jingwen_updated.pdf} & \file{/downloads/Jingwen_Feng_Resume.pdf} & Resume should have a clean path and filename. \\
+\file{/ai/pancake-algorithm/} & \file{/research/pancake-sorting-archive} & Archive old AI class project if still desired. \\
+\end{longtable}
+
+\section{Multilingual Requirements}
+\begin{itemize}
+    \item Default language is English.
+    \item Language selector must appear in the top header on desktop and inside the mobile menu on phones.
+    \item Supported languages: English (EN), Simplified Chinese (中文), German (DE).
+    \item Selected language should persist across reloads.
+    \item Changing language should preserve the current page when possible.
+    \item Every visible string must be translated: navigation, buttons, headings, project status labels, card text, alt text where practical, SEO descriptions, footer, and error page.
+    \item Technical terms must be translated carefully and consistently. Avoid awkward machine translation.
+\end{itemize}
+
+\subsection{Translation Style Guide}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.20\textwidth}>{\raggedright\arraybackslash}p{0.25\textwidth}>{\raggedright\arraybackslash}p{0.25\textwidth}>{\raggedright\arraybackslash}p{0.22\textwidth}}
+\textbf{English} & \textbf{Chinese} & \textbf{German} & \textbf{Notes} \\\hline
+Home & 首页 & Startseite & Navigation. \\
+About & 关于我 & Über mich & Warm personal page. \\
+Research & 研究 & Forschung & Main academic page. \\
+Creative & 创作 & Kreatives & Art/music page. \\
+Updates & 动态 & Aktuelles & Professional news. \\
+Contact & 联系 & Kontakt & Contact page. \\
+Resume & 简历 & Lebenslauf & Button label. \\
+Publication & 论文发表 & Publikation & Use for peer-reviewed item. \\
+Course Final Project & 课程期末项目 & Kursabschlussprojekt & Use for Spring 2026 geometry project. \\
+Research Prototype & 研究原型 & Forschungsprototyp & Use for Fall 2025 next-note project. \\
+Ongoing & 进行中 & Laufend & Status badge. \\
+Human-Robot Interaction & 人机/人机机器人交互 & Mensch-Roboter-Interaktion & Use HRI abbreviation if helpful. \\
+Music AI & 音乐人工智能 & Musik-KI & Keep concise. \\
+Interpretable AI & 可解释人工智能 & Interpretierbare KI & Research identity. \\
+\end{longtable}
+
+\section{Visual Design System}
+\subsection{Mood}
+The website should feel like a soft academic studio: warm light, flowers, elegant paper, delicate geometry, music motifs, and research diagrams. It must be professional enough for professors and recruiters while still feeling like Jingwen.
+
+\subsection{Colors}
+Use CSS tokens with this approximate palette:
+\begin{itemize}
+    \item Cream background: \file{#FFF8F1}
+    \item Soft blush: \file{#F6C8D5}
+    \item Petal pink: \file{#FFE6EF}
+    \item Powder blue: \file{#DDEEFF}
+    \item Sage green: \file{#D8E8D2}
+    \item Warm gold: \file{#D8B46A}
+    \item Ink navy: \file{#243044}
+    \item Muted slate: \file{#667085}
+    \item Card white: \file{rgba(255,255,255,0.82)}
+    \item Border: \file{rgba(36,48,68,0.12)}
+\end{itemize}
+
+Rules:
+\begin{itemize}
+    \item Use cream and card-white as base.
+    \item Use blush/petal for warmth and cute accents.
+    \item Use ink navy for primary text to keep professional contrast.
+    \item Use powder blue and sage for research/project tags.
+    \item Use warm gold only as a small accent, not as a heavy background.
+    \item All text must pass contrast requirements.
+\end{itemize}
+
+\subsection{Typography}
+\begin{itemize}
+    \item Display font: elegant serif for headings, e.g., Playfair Display, Cormorant Garamond, or a similar refined serif.
+    \item Body font: clean modern sans, e.g., Inter, Source Sans, Noto Sans, or similar.
+    \item Chinese font fallback: Noto Sans SC or system Chinese sans.
+    \item German should use same Latin font system as English.
+    \item Hero headline should be large but not oversized: approximately 48--64px desktop, 34--42px tablet, 28--34px mobile.
+    \item Body text should be 16--18px with line-height around 1.65.
+\end{itemize}
+
+\subsection{Layout and Shapes}
+\begin{itemize}
+    \item Use rounded cards: 20--28px radius.
+    \item Use subtle shadows: soft, low-opacity, not heavy black shadows.
+    \item Use thin borders with translucent navy or blush.
+    \item Use decorative shapes: small petals, sparkles, dots, gentle Bezier curves, music-note-like lines, and geometric simplex lines.
+    \item Avoid clutter. Cute details should be background accents, not everywhere.
+    \item Use a max-width container around 1120--1200px.
+    \item Use generous whitespace and section spacing.
+\end{itemize}
+
+\subsection{Microinteractions}
+\begin{itemize}
+    \item Cards may lift 2--4px on hover.
+    \item Buttons may show a soft shine or petal accent.
+    \item Section entries may fade/slide in gently, but respect prefers-reduced-motion.
+    \item Language switching should feel instant and not reload the whole page if possible.
+    \item Use focus-visible outlines that match blush/powder blue and are clearly visible.
+\end{itemize}
+
+\section{Responsive Design Requirements}
+\begin{itemize}
+    \item Desktop: two-column hero; project cards in 2--3 columns; sticky header.
+    \item Tablet: hero stacks if image feels cramped; project cards in 2 columns.
+    \item Mobile phone: one-column layout; nav collapses into menu; hero image crops safely; buttons stack; cards are full width; text remains at least 16px.
+    \item Images must have responsive widths and heights to prevent layout shift.
+    \item Avoid fixed 400px profile images on mobile.
+    \item Videos should lazy load and use poster images.
+    \item Tables, metrics, and project detail sections should wrap gracefully.
+\end{itemize}
+
+\section{Accessibility Requirements}
+\begin{itemize}
+    \item Add skip-to-content link.
+    \item Use semantic landmarks: header, nav, main, section, footer.
+    \item All images must have meaningful alt text or empty alt only if decorative.
+    \item All icon-only links must have accessible labels.
+    \item Language selector must be keyboard navigable.
+    \item Mobile menu must trap focus and close with Escape.
+    \item Color contrast must be checked.
+    \item Do not rely on color alone for statuses.
+    \item Support reduced motion.
+\end{itemize}
+
+\section{SEO and Social Sharing Requirements}
+\begin{itemize}
+    \item Page title example: ``Jingwen Feng | Applied Mathematics, ML/AI, Music AI, HRI''.
+    \item Meta description should mention applied mathematics, machine learning, human-robot interaction, music AI, and multilingual portfolio.
+    \item Add Open Graph image based on hero design.
+    \item Add canonical links and language alternates where implementation supports them.
+    \item Use structured data for Person and ScholarlyArticle/CreativeWork if implementation allows.
+    \item Project pages should have unique titles and descriptions.
+\end{itemize}
+
+\section{Performance Requirements}
+\begin{itemize}
+    \item Compress the new hero image and art images.
+    \item Do not ship raw huge MOV files to the homepage.
+    \item Lazy-load below-the-fold images and videos.
+    \item Keep JavaScript minimal.
+    \item Use static content data so pages are fast.
+    \item Aim for strong Lighthouse scores: performance, accessibility, best practices, and SEO.
+\end{itemize}
+
+\section{DigitalOcean Deployment Plan}
+\begin{itemize}
+    \item Push \file{jingwen-feng-portfolio-2026} to GitHub.
+    \item Use DigitalOcean App Platform as a static-site deployment from the GitHub repository.
+    \item Build command should be equivalent to \file{npm run build}.
+    \item Output directory should be \file{dist}.
+    \item Use \file{do-app.yaml} or DigitalOcean dashboard configuration, but do not commit secrets.
+    \item Add a custom domain only after the site builds correctly.
+    \item Before deployment, run translation validation, build, and local preview.
+\end{itemize}
+
+\section{Content Rules and Honesty Rules}
+\begin{itemize}
+    \item Do not claim the Spring 2026 Geometry-Routed project is published. It is a course final project / manuscript preparing submission to professor.
+    \item Do not overstate the Fall 2025 Beethoven Next-Note result. Mention the polynomial approach was exploratory and not fully stable.
+    \item Do not invent LinkedIn posts. If LinkedIn is inaccessible, ask Jingwen to provide post text/screenshots, then summarize them into the Updates page.
+    \item Do not publish personal phone number unless Jingwen explicitly wants it public.
+    \item Do not publish payment method as a main page.
+    \item Use official links for publications whenever possible.
+    \item Keep limitations in project detail pages; this makes the portfolio more credible.
+\end{itemize}
+
+\section{Final Quality Checklist}
+Before calling the redesign finished, verify:
+\begin{enumerate}
+    \item The new hero photo is used and looks good on desktop, tablet, and mobile.
+    \item Language selector works for English, Chinese, and German.
+    \item Every page has translated visible text.
+    \item Old URLs redirect to new routes.
+    \item Resume download works.
+    \item HRI publication links work.
+    \item Project cards use correct statuses and dates.
+    \item No fabricated LinkedIn updates appear.
+    \item No \file{.DS_Store}, \file{__pycache__}, \file{.idea}, accidental server files, or raw private files are committed.
+    \item Mobile navigation works by keyboard and touch.
+    \item All images have alt text.
+    \item Site builds to \file{dist/} and can deploy to DigitalOcean.
+\end{enumerate}
+
+\section{Final Master Prompt to Give to the Website Builder}
+\begin{quote}
+You are a senior product designer, front-end architect, multilingual content editor, and accessibility-focused portfolio designer. Redesign Jingwen Feng's personal website from the uploaded old site archive, resume, project papers, and new hero photo. Do not copy the old visual design. Create a new cute + professional multilingual portfolio with English as the main language and Chinese/German selectable at the top.
+
+Use the repository folder name \file{jingwen-feng-portfolio-2026}. Use the planning prompt file name \file{JingwenFeng_Portfolio_Redesign_MasterPrompt.tex}. Build the project as a static-site-friendly modern front-end suitable for GitHub and DigitalOcean App Platform deployment. The site must be responsive on mobile phones, tablets, and desktops.
+
+Use the new uploaded photo of Jingwen beside flowers as the main hero image. Save it as \file{public/media/hero/jingwen-flowers-hero.jpg} and create optimized variants. The visual style should be warm cream, soft blush, powder blue, sage, muted navy, and tiny gold accents. Use rounded cards, subtle flowers, delicate geometric lines, music-inspired accents, and elegant typography. The site should be cute but never childish.
+
+Create pages: Home, About, Research, Project Detail pages, Creative, Updates, Contact, and NotFound. Create clean structured content files for profile, education, skills, publications, projects, updates, creative media, and links. Create translation files \file{en.json}, \file{zh.json}, and \file{de.json}. Every visible string must be translated. The language selector must persist selected language and appear in the top navigation and mobile menu.
+
+Featured content must include: the ICSR + AI 2024 publication ``Towards Human-Robot Co-Creative Collaboration Through Interactive Task Dialogue''; the Spring 2026 course final project ``Geometry-Routed Convex Realization of Beethoven 4-Note Motifs''; the Fall 2025 prototype ``Next Note Prediction with Beethoven-Style Motif Modeling''; the ongoing 2026 ``Humanitarian Early Warning via Spectral Graph Diffusion'' project; and the 2024 ``Heart Disease Prediction System.'' Present all work honestly with correct status badges. Do not claim unpublished projects are published. Do not invent LinkedIn posts; only include LinkedIn-style updates if Jingwen provides the text or confirms them.
+
+Create legacy redirects from old pages to new routes: \file{academic.html} to \file{/research}, \file{art-portfolio.html} to \file{/creative#art}, \file{drawings.html} to \file{/creative#drawings}, \file{ai-art.html} to \file{/creative#ai-art}, \file{music.html} to \file{/creative#music}, \file{puppy.html} to an optional life/creative section, \file{payment.html} to \file{/contact}, and the old resume PDF path to \file{/downloads/Jingwen_Feng_Resume.pdf}.
+
+Optimize images and videos, use semantic HTML, keyboard-accessible navigation, proper alt text, visible focus states, reduced-motion support, SEO metadata, Open Graph image, robots.txt, sitemap.xml, and a clean DigitalOcean deployment configuration. The result should feel like Jingwen: mathematical, creative, warm, international, multilingual, research-driven, and beautifully professional.
+\end{quote}
+
+\end{document}
